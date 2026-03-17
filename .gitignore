@@ -1,0 +1,36 @@
+# .gitignore
+
+# Data — never commit raw datasets
+data/raw/
+data/processed/
+*.jsonl
+*.csv
+
+# Models — push to HuggingFace Hub instead
+models/
+*.pt
+*.bin
+*.safetensors
+
+# Logs & outputs
+logs/
+evaluation_outputs/
+wandb/
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
